@@ -27,6 +27,10 @@ body {
     max-height: calc(100vh - 200px);
 }
 
+.container canvas {
+    margin-left: 8px;
+}
+
 figure {
     margin: 0;
     padding: 0;
